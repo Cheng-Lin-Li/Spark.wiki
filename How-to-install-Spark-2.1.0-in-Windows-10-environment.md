@@ -33,22 +33,33 @@ http://toodey.com/2015/08/10/hadoop-installation-on-windows-without-cygwin-in-10
 This is an example.
 
 JAVA_HOME=C:\Program Files\Java\jre1.8.0_121
+
 SPARK_HOME=C:\somewhere\spark-2.1.0-bin-hadoop2.7
+
 HADOOP_HOME=C:\somewhere\hadoop-2.7.3
 
 Append below variable into "Path" 
+
 %SPARK_HOME%\bin
 
 5. Grant permission to temp folder
+
 Create a temp folder under c:\tmp\hive
+
 Execute below command as administrator.
+
 winutils.exe chmod 777 C:\tmp\hive
 
 6. Try it.
+
 Go to the c:\somewhere\spark-2.1.0-bin-hadoop2.7\bin\
+
 execute "spark-shell" or "pyspark".
+
 Hope you will see below screen.
+
 =====================
+
 C:\somewhere\spark-2.1.0-bin-hadoop2.7\bin>pyspark
 Picked up _JAVA_OPTIONS: -Xmx512M -Xms512M
 Python 3.5.2 |Anaconda custom (64-bit)| (default, Jul  5 2016, 11:41:13) [MSC v.1900 64 bit (AMD64)] on win32
@@ -70,7 +81,8 @@ Using Python version 3.5.2 (default, Jul  5 2016 11:41:13)
 SparkSession available as 'spark'.
 >>>
 
-
+===========================
 
 ### Reference website:
+
 https://hernandezpaul.wordpress.com/2016/01/24/apache-spark-installation-on-windows-10/
