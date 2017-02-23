@@ -38,11 +38,11 @@ SPARK_HOME=C:\somewhere\spark-2.1.0-bin-hadoop2.7
 
 HADOOP_HOME=C:\somewhere\hadoop-2.7.3
 
-Append below variable into "Path" 
+4.3 Append below variable into "Path" 
 
 %SPARK_HOME%\bin
 
-5. Grant permission to temp folder
+### 5. Grant permission to temp folder
 
 Create a temp folder under c:\tmp\hive
 
@@ -50,7 +50,7 @@ Execute below command as administrator.
 
 winutils.exe chmod 777 C:\tmp\hive
 
-6. Try it.
+### 6. Try it.
 
 Go to the c:\somewhere\spark-2.1.0-bin-hadoop2.7\bin\
 
