@@ -60,26 +60,26 @@ Hope you will see below screen.
 
 =====================
 
-C:\somewhere\spark-2.1.0-bin-hadoop2.7\bin>pyspark
-Picked up _JAVA_OPTIONS: -Xmx512M -Xms512M
-Python 3.5.2 |Anaconda custom (64-bit)| (default, Jul  5 2016, 11:41:13) [MSC v.1900 64 bit (AMD64)] on win32
-Type "help", "copyright", "credits" or "license" for more information.
-Picked up _JAVA_OPTIONS: -Xmx512M -Xms512M
-Picked up _JAVA_OPTIONS: -Xmx512M -Xms512M
-Using Spark's default log4j profile: org/apache/spark/log4j-defaults.properties
-Setting default log level to "WARN".
-To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
-17/02/23 09:49:45 WARN ObjectStore: Failed to get database global_temp, returning NoSuchObjectException
-Welcome to
-      ____              __
-     / __/__  ___ _____/ /__
-    _\ \/ _ \/ _ `/ __/  '_/
-   /__ / .__/\_,_/_/ /_/\_\   version 2.1.0
-      /_/
+* C:\somewhere\spark-2.1.0-bin-hadoop2.7\bin>pyspark
+* Picked up _JAVA_OPTIONS: -Xmx512M -Xms512M
+* Python 3.5.2 |Anaconda custom (64-bit)| (default, Jul  5 2016, 11:41:13) [MSC v.1900 64 bit (AMD64)] on win32
+* Type "help", "copyright", "credits" or "license" for more information.
+* Picked up _JAVA_OPTIONS: -Xmx512M -Xms512M
+* Picked up _JAVA_OPTIONS: -Xmx512M -Xms512M
+* Using Spark's default log4j profile: org/apache/spark/log4j-defaults.properties
+* Setting default log level to "WARN".
+* To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+* 17/02/23 09:49:45 WARN ObjectStore: Failed to get database global_temp, returning NoSuchObjectException
+* Welcome to
+*       ____              __
+*      / __/__  ___ _____/ /__
+*     _\ \/ _ \/ _ `/ __/  '_/
+*    /__ / .__/\_,_/_/ /_/\_\   version 2.1.0
+*       /_/
 
-Using Python version 3.5.2 (default, Jul  5 2016 11:41:13)
-SparkSession available as 'spark'.
->>>
+* Using Python version 3.5.2 (default, Jul  5 2016 11:41:13)
+* SparkSession available as 'spark'.
+* >>>
 
 ===========================
 
