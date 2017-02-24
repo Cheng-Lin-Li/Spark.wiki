@@ -54,7 +54,7 @@ winutils.exe chmod 777 C:\tmp\hive
 
 Go to the c:\somewhere\spark-2.1.0-bin-hadoop2.7\bin\
 
-execute "spark-shell" or "pyspark".
+execute "spark-shell", "pyspark" or "spark-submit <app_name>" for your program.
 
 Hope everything good.
 
